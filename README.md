@@ -472,6 +472,8 @@ enterprise-network-documentation-ipam/
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:134E4A,100:A78BFA&height=150&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=26&fontColor=ffffff&fontAlignY=68" alt="Built and tested by Mlungisi" />
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C6BC4,100:134E4A&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20Enterprise%20Network%20Documentation%20with%20phpIPAM%20Lab&descSize=14&descAlignY=78" width="100%" alt="footer banner"/>
+
+</div>
