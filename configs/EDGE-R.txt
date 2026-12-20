@@ -1,0 +1,44 @@
+! ============================================================
+! Device   : EDGE-R (edge router)
+! Lab      : enterprise-network-documentation-ipam
+! Platform : Ping My Network (Cisco IOS simulation)
+! State    : final working state
+! Source   : filtered "show running-config" output (2026-12-18 and 2026-12-19)
+! Notes    : - duplex, speed and media-type lines are platform defaults shown in the output.
+!            - Static routes only, no NAT and no routing protocol in this lab.
+! ============================================================
+!
+hostname EDGE-R
+!
+interface GigabitEthernet0/0
+ description ROUTED-to-CORE-L3-G0/1
+ ip address 10.10.0.250 255.255.255.252
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/1
+ description ROUTED-to-ISP-SIM-G0/0
+ ip address 10.10.0.253 255.255.255.252
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/2
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/3
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+ip route 0.0.0.0 0.0.0.0 10.10.0.254
+ip route 10.10.0.0 255.255.255.0 10.10.0.249
+!
+end

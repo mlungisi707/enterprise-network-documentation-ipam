@@ -1,0 +1,46 @@
+! ============================================================
+! Device   : ISP-SIM (simulated ISP router)
+! Lab      : enterprise-network-documentation-ipam
+! Platform : Ping My Network (Cisco IOS simulation)
+! State    : final working state
+! Source   : filtered "show running-config" output (2026-12-18 and 2026-12-19)
+! Notes    : - Loopback0 (198.51.100.1) is a pretend internet address used for ping tests.
+!            - duplex, speed and media-type lines are platform defaults shown in the output.
+! ============================================================
+!
+hostname ISP-SIM
+!
+interface Loopback0
+ ip address 198.51.100.1 255.255.255.255
+!
+interface GigabitEthernet0/0
+ description ROUTED-to-EDGE-R-G0/1
+ ip address 10.10.0.254 255.255.255.252
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/1
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/2
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/3
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+ip route 10.10.0.0 255.255.255.0 10.10.0.253
+!
+end

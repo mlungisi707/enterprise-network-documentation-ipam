@@ -1,0 +1,71 @@
+! ============================================================
+! Device   : CORE-L3 (Layer 3 core switch)
+! Lab      : enterprise-network-documentation-ipam
+! Platform : Ping My Network (Cisco IOS simulation)
+! State    : final working state, after the three planted faults were fixed
+! Source   : filtered "show running-config" output (2026-12-18 and 2026-12-19)
+!            and "show vlan brief" for the VLAN names
+! Notes    : - Unused default ports are left out.
+!            - VLAN names are not stored in the running-config on this platform,
+!              so the vlan block below comes from "show vlan brief".
+!            - "spanning-tree mode rapid-pvst" is the platform default, not set by hand.
+! ============================================================
+!
+hostname CORE-L3
+!
+ip routing
+!
+! --- VLAN database (from show vlan brief) ---
+vlan 10
+ name MANAGEMENT
+vlan 20
+ name OPERATIONS
+vlan 30
+ name FINANCE
+vlan 40
+ name SERVERS
+vlan 50
+ name GUEST
+!
+spanning-tree mode rapid-pvst
+!
+interface FastEthernet0/1
+ description TRUNK-to-ACC-SW1-F0/1
+ switchport trunk allowed vlan 10,20,30
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface FastEthernet0/2
+ description TRUNK-to-ACC-SW2-F0/1
+ switchport trunk allowed vlan 10,40,50
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface GigabitEthernet0/1
+ description ROUTED-to-EDGE-R-G0/0
+ no switchport
+ ip address 10.10.0.249 255.255.255.252
+ negotiation auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan10
+ ip address 10.10.0.241 255.255.255.248
+!
+interface Vlan20
+ ip address 10.10.0.1 255.255.255.128
+!
+interface Vlan30
+ ip address 10.10.0.129 255.255.255.192
+!
+interface Vlan40
+ ip address 10.10.0.225 255.255.255.240
+!
+interface Vlan50
+ ip address 10.10.0.193 255.255.255.224
+!
+ip route 0.0.0.0 0.0.0.0 10.10.0.250
+!
+end
