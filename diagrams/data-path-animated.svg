@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-labelledby="t d" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Animated data path</title>
+<desc id="d">Illustration of how a packet travels from PC-OPS to SRV-1 and to the pretend internet, built from real ping and traceroute results.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#134E4A"/></linearGradient></defs>
+<rect width="1200" height="880" rx="18" fill="#0B1F1E"/>
+<rect width="1200" height="8" rx="4" fill="url(#g)"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#F3F0FF">How data travels: two flows from PC-OPS</text>
+<text x="40" y="78" font-size="14" fill="#9FB8B5">Illustration drawn from real pings and traces (Figures 14, 15 and 16). Only routers and the Layer 3 switch count as hops.</text>
+<line x1="600" y1="340" x2="330" y2="510" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"  stroke-opacity="0.45"/>
+<line x1="600" y1="340" x2="870" y2="510" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"  stroke-opacity="0.45"/>
+<line x1="600" y1="340" x2="330" y2="190" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 6" stroke-opacity="0.45"/>
+<line x1="330" y1="190" x2="870" y2="190" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 6" stroke-opacity="0.45"/>
+<line x1="330" y1="510" x2="190" y2="690" stroke="#7FB5AE" stroke-width="3" stroke-linecap="round"  stroke-opacity="0.45"/>
+<line x1="330" y1="510" x2="470" y2="690" stroke="#7FB5AE" stroke-width="3" stroke-linecap="round"  stroke-opacity="0.45"/>
+<line x1="870" y1="510" x2="730" y2="690" stroke="#7FB5AE" stroke-width="3" stroke-linecap="round"  stroke-opacity="0.45"/>
+<line x1="870" y1="510" x2="1010" y2="690" stroke="#7FB5AE" stroke-width="3" stroke-linecap="round"  stroke-opacity="0.45"/>
+<polyline points="190,690 330,510 600,340 870,510 730,690" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 10"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></polyline>
+<polyline points="190,690 330,510 600,340 330,190 870,190" fill="none" stroke="#F0ABFC" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 10"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></polyline>
+<rect x="245.0" y="159.0" width="170" height="62" rx="12" fill="#0F3D3A" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="330" y="187" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">EDGE-R</text>
+<text x="330" y="206" text-anchor="middle" font-size="11.5" fill="#B6D6D2">Edge router</text>
+<rect x="785.0" y="159.0" width="170" height="62" rx="12" fill="#0F3D3A" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="870" y="187" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">ISP-SIM</text>
+<text x="870" y="206" text-anchor="middle" font-size="11.5" fill="#B6D6D2">Simulated ISP router</text>
+<rect x="515.0" y="309.0" width="170" height="62" rx="12" fill="#A78BFA" stroke="#EDE9FE" stroke-width="2.5"/>
+<text x="600" y="337" text-anchor="middle" font-size="17" font-weight="700" fill="#0B1F1E">CORE-L3</text>
+<text x="600" y="356" text-anchor="middle" font-size="11.5" fill="#2E1065">Layer 3 core switch</text>
+<rect x="245.0" y="479.0" width="170" height="62" rx="12" fill="#134E4A" stroke="#A78BFA" stroke-width="2.5"/>
+<text x="330" y="507" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">ACC-SW1</text>
+<text x="330" y="526" text-anchor="middle" font-size="11.5" fill="#B6D6D2">Layer 2 access switch</text>
+<rect x="785.0" y="479.0" width="170" height="62" rx="12" fill="#134E4A" stroke="#A78BFA" stroke-width="2.5"/>
+<text x="870" y="507" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">ACC-SW2</text>
+<text x="870" y="526" text-anchor="middle" font-size="11.5" fill="#B6D6D2">Layer 2 access switch</text>
+<rect x="115.0" y="662.0" width="150" height="56" rx="12" fill="#102F2D" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="190" y="687" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">PC-OPS</text>
+<text x="190" y="706" text-anchor="middle" font-size="11.5" fill="#9FB8B5">End host</text>
+<rect x="395.0" y="662.0" width="150" height="56" rx="12" fill="#102F2D" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="470" y="687" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">PC-FIN</text>
+<text x="470" y="706" text-anchor="middle" font-size="11.5" fill="#9FB8B5">End host</text>
+<rect x="655.0" y="662.0" width="150" height="56" rx="12" fill="#102F2D" stroke="#F0ABFC" stroke-width="2.5"/>
+<text x="730" y="687" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">SRV-1</text>
+<text x="730" y="706" text-anchor="middle" font-size="11.5" fill="#9FB8B5">Server</text>
+<rect x="935.0" y="662.0" width="150" height="56" rx="12" fill="#102F2D" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="1010" y="687" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F0FF">PC-GUEST</text>
+<text x="1010" y="706" text-anchor="middle" font-size="11.5" fill="#9FB8B5">End host</text>
+<rect x="508.8" y="373.8" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="530.5" y="387.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/1</text>
+<rect x="377.9" y="456.2" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="399.5" y="470.2" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/1</text>
+<rect x="647.9" y="373.8" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="669.5" y="387.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/2</text>
+<rect x="778.8" y="456.2" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="800.5" y="470.2" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/1</text>
+<rect x="501.6" y="287.3" width="43.3" height="20" rx="10" fill="#A78BFA"/><text x="523.2" y="301.3" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">G0/1</text>
+<rect x="385.1" y="222.7" width="43.3" height="20" rx="10" fill="#A78BFA"/><text x="406.8" y="236.7" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">G0/0</text>
+<rect x="417.4" y="180.0" width="43.3" height="20" rx="10" fill="#A78BFA"/><text x="439.0" y="194.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">G0/1</text>
+<rect x="739.4" y="180.0" width="43.3" height="20" rx="10" fill="#A78BFA"/><text x="761.0" y="194.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">G0/0</text>
+<rect x="269.5" y="549.9" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="291.2" y="563.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/2</text>
+<rect x="211.7" y="633.1" width="29.6" height="20" rx="10" fill="#5EEAD4"/><text x="226.5" y="647.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0</text>
+<rect x="347.2" y="549.9" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="368.8" y="563.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/3</text>
+<rect x="418.7" y="633.1" width="29.6" height="20" rx="10" fill="#5EEAD4"/><text x="433.5" y="647.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0</text>
+<rect x="809.5" y="549.9" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="831.2" y="563.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/2</text>
+<rect x="751.7" y="633.1" width="29.6" height="20" rx="10" fill="#5EEAD4"/><text x="766.5" y="647.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0</text>
+<rect x="887.2" y="549.9" width="43.3" height="20" rx="10" fill="#5EEAD4"/><text x="908.8" y="563.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0/3</text>
+<rect x="958.7" y="633.1" width="29.6" height="20" rx="10" fill="#5EEAD4"/><text x="973.5" y="647.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F1E">F0</text>
+<rect x="675.5" y="330.0" width="73.0" height="20" rx="10" fill="#0B1F1E" stroke="#F3F0FF" stroke-width="1.5"/><text x="712.0" y="344.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F3F0FF">L3 hop 1</text>
+<rect x="261.4" y="128.0" width="137.2" height="20" rx="10" fill="#0B1F1E"/><text x="330.0" y="142.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F0ABFC">L3 hop 2 (flow B)</text>
+<rect x="762.2" y="128.0" width="215.6" height="20" rx="10" fill="#0B1F1E"/><text x="870.0" y="142.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F0ABFC">hop 3 = destination (flow B)</text>
+<rect x="622.2" y="726.0" width="215.6" height="20" rx="10" fill="#0B1F1E"/><text x="730.0" y="740.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5EEAD4">hop 2 = destination (flow A)</text>
+<rect x="110.7" y="726.0" width="158.6" height="20" rx="10" fill="#0B1F1E"/><text x="190.0" y="740.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F3F0FF">source of both flows</text>
+<line x1="760" y1="40" x2="800" y2="40" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/><text x="810" y="45" font-size="13" fill="#F3F0FF">Flow A: ping 10.10.0.230 (SRV-1)</text>
+<line x1="760" y1="64" x2="800" y2="64" stroke="#F0ABFC" stroke-width="5" stroke-linecap="round"/><text x="810" y="69" font-size="13" fill="#F3F0FF">Flow B: tracert 198.51.100.1 (ISP-SIM)</text>
+<text x="760" y="92" font-size="12" fill="#9FB8B5">Traceroute shows only 10.10.0.1, 10.10.0.250, 198.51.100.1 (Figure 15).</text>
+<circle r="11" fill="#5EEAD4" stroke="#ffffff" stroke-width="2.5"><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.5;1" path="M 190 690 L 330 510 L 600 340 L 870 510 L 730 690"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="24s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#F0ABFC" stroke="#ffffff" stroke-width="2.5" opacity="0"><animateMotion dur="24s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1" keyTimes="0;0.5;1" path="M 190 690 L 330 510 L 600 340 L 330 190 L 870 190"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.51;1" dur="24s" repeatCount="indefinite"/></circle>
+<rect x="40" y="762" width="1120" height="100" rx="14" fill="#102F2D" stroke="#A78BFA" stroke-width="2"/>
+<g opacity="1">
+<animate attributeName="opacity" values="1;1;0;0" keyTimes="0.00000;0.10020;0.10420;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#5EEAD4" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#5EEAD4">1/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#5EEAD4">FLOW A  ·  PC-OPS to SRV-1  ·  ping 10.10.0.230</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">1  PC-OPS sends to its gateway 10.10.0.1</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">The frame enters ACC-SW1 on F0/2, an access port in VLAN 20.</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.10420;0.10820;0.24600;0.25000;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#5EEAD4" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#5EEAD4">2/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#5EEAD4">FLOW A  ·  PC-OPS to SRV-1  ·  ping 10.10.0.230</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">2  ACC-SW1 sends it up the trunk to CORE-L3</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">Trunk F0/1 carries it tagged with VLAN 20 (allowed VLANs 10,20,30).</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.25000;0.25400;0.39180;0.39580;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#5EEAD4" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#5EEAD4">3/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#5EEAD4">FLOW A  ·  PC-OPS to SRV-1  ·  ping 10.10.0.230</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">3  CORE-L3 routes it from VLAN 20 to VLAN 40 (hop 1)</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">Vlan20 SVI receives it. Vlan40 SVI sends it out trunk F0/2, tagged VLAN 40 (allowed 10,40,50).</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.39580;0.39980;0.49600;0.50000;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#5EEAD4" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#5EEAD4">4/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#5EEAD4">FLOW A  ·  PC-OPS to SRV-1  ·  ping 10.10.0.230</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">4  ACC-SW2 delivers it to SRV-1 (10.10.0.230)</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">It removes the tag and sends it out access port F0/2. Reply TTL 127 means one routed hop (Figure 14).</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.50000;0.50400;0.57768;0.58168;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#F0ABFC" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#F0ABFC">1/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#F0ABFC">FLOW B  ·  PC-OPS to 198.51.100.1  ·  traceroute</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">1  Same first leg: PC-OPS to its gateway 10.10.0.1</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">The frame enters ACC-SW1 on F0/2, an access port in VLAN 20.</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.58168;0.58568;0.69196;0.69596;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#F0ABFC" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#F0ABFC">2/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#F0ABFC">FLOW B  ·  PC-OPS to 198.51.100.1  ·  traceroute</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">2  Up the trunk to CORE-L3 (hop 1)</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">ACC-SW1 F0/1 carries it tagged VLAN 20. CORE-L3 has no specific route, so it uses its default route.</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.69596;0.69996;0.80259;0.80659;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#F0ABFC" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#F0ABFC">3/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#F0ABFC">FLOW B  ·  PC-OPS to 198.51.100.1  ·  traceroute</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">3  CORE-L3 forwards it to EDGE-R (hop 2)</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">Default route 0.0.0.0/0 via 10.10.0.250, over the routed link G0/1 to G0/0.</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.80659;0.81059;0.99600;1.00000;1.00000" dur="24s" repeatCount="indefinite"/>
+<circle cx="88" cy="812" r="26" fill="#0B1F1E" stroke="#F0ABFC" stroke-width="3"/><text x="88" y="819" text-anchor="middle" font-size="20" font-weight="700" fill="#F0ABFC">4/4</text>
+<text x="136" y="790" font-size="12.5" font-weight="700" fill="#F0ABFC">FLOW B  ·  PC-OPS to 198.51.100.1  ·  traceroute</text>
+<text x="136" y="814" font-size="18" font-weight="700" fill="#F3F0FF">4  EDGE-R forwards it to ISP-SIM, the destination (hop 3)</text>
+<text x="136" y="838" font-size="14" fill="#9FB8B5">Default route via 10.10.0.254. ISP-SIM answers from Loopback0 198.51.100.1. Reply TTL 253 (Figure 14).</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozYjhkZjYyNC01Y2FkLTQzMzItYjZkNC0xMTcyMDcyNTg1N2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPfRXjyuN/syQMBI5rHrSQ8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MzU4YTYyYS0zOGUzLTQ3ODItODk0Yy1lMGI3NTFkYTY3Y2NscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoNh8i1vz4SfZv5JFwP3pYXQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggEDZxrcbUzhGp9iLc4LHFfGQmlNtkZVnZ3TS/vL9LjPmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPDn30ErJvLrkeqqhpRnOgYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAGo2qUR6gAI2Jy59vGzLbbgHyVbXT6XN1CLnfnKG2uHZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUFVZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNiOGRmNjI0LTVjYWQtNDMzMi1iNmQ0LTExNzIwNzI1ODU3ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVjOTlkZWMyLTA1NjYtNDQ4ZC05YjVjLWExM2IyNmU1Y2Q4NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAQNnGtxtTOEan2ItzgscV8ZCaU22RlWdndNL+8v0uM+aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggONJvN3q95lF61A65SBf4DZoedA+TNiX3EZoSzdixlGSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZ/PH/4486qPdVk/RCfYzpBBhFg96ymAYJvrRKtLZHIV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBYH6/tsqC/XSPH/MchXc6LwQk8PwwODUxquKptxf3ovOFYyR3siJiPat0X5V+dX6OvDde1dquDyc8boit2smE8=</c2pa:manifest></metadata></svg>
